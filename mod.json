@@ -1,0 +1,9 @@
+{
+  "geode": "4.0.0",
+  "version": "v1.0.0",
+  "id": "ваш_ник.my-first-mod",
+  "name": "My First Mod",
+  "developer": "Ваше имя",
+  "description": "Добавляет декор в уровень.",
+  "tags": []
+}
