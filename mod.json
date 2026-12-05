@@ -1,9 +1,17 @@
 {
-  "geode": "4.0.0",
-  "version": "v1.0.0",
-  "id": "ваш_ник.my-first-mod",
-  "name": "My First Mod",
-  "developer": "Ваше имя",
-  "description": "Добавляет декор в уровень.",
-  "tags": []
+	"geode": "4.10.2",
+	"gd": {
+		"win": "2.2074",
+		"android": "2.2074",
+		"mac": "2.2074",
+		"ios": "2.2074"
+	},
+	"id": "ваш_ник.my-first-mod",
+	"name": "My First Mod",
+	"version": "v1.0.0",
+	"developer": "Ваше имя",
+	"description": "Добавляет декор в уровень.",
+	"dependencies": {
+		"geode.node-ids": ">=v1.23.3"
+	}
 }
